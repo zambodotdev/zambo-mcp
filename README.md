@@ -91,7 +91,7 @@ Works in Claude, ChatGPT, Grok, Cursor, and any Streamable HTTP MCP client. No A
 2. Ask your client to make one free call, for example: check the live price of BTC.
 3. Open the receipt link the call returns (it looks like https://zambo.dev/run/...).
 4. Paste the receipt id at https://zambo.dev/verify/ and watch it check out: the saved result matches its digest, so you can confirm it was not changed after it was saved.
-5. Post your receipt link in the AER-1 conformance challenge issue on the [aer-1 repo](https://github.com/zambodotdev/aer-1/issues/4) or start a discussion on this repo, and say what the receipt let you check.
+5. Post your receipt link in the AER-1 conformance challenge issue on the [aer-1 repo](https://github.com/zambodotdev/aer-1/issues/4) or post it in [New implementers and builders: join here](https://github.com/zambodotdev/zambo-mcp/discussions/6), and say what the receipt let you check.
 
 ## Your first prompt
 
