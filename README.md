@@ -16,6 +16,8 @@ Give your AI hands, memory, and proof. Your AI forgets everything the second you
 
 **HANDOVER is the flagship:** hand a live job from one AI to another as one link, with the full record attached.
 
+**Swarms:** continuity is per caller, so a swarm passes work only through handovers, with a verified receipt for each hop and a record the next agent can re-check.
+
 [Add Zambo](https://zambo.dev/add/) · [Verify a receipt](https://zambo.dev/verify/) · [Day Pass](https://zambo.dev/day-pass/) · [Founder](https://zambo.dev/founder/)
 
 **Free tier:** Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Day Pass: $0.99 for unlimited use for 24 hours.
