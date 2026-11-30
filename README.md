@@ -37,6 +37,8 @@ Give your AI hands, memory, and proof. Your AI forgets everything the second you
 
 **See a handover:** [watch the 61-second narrated walkthrough](https://dev.to/rambozambo/watch-a-handover-43-seconds-start-to-finish-2enj), a real job filmed as it ran, from the first call to the check anyone can re-run.
 
+**Related:** [Accepting handed-over work, with proof](https://rambozambodotdev.gitlab.io/aer1-hub/your-agent-finished-in-another-app.html) · [What a Zambo receipt is](https://rambozambodotdev.gitlab.io/aer1-hub/receipt-for-handover.html)
+
 **Main code home: [GitLab](https://gitlab.com/rambozambodotdev/zambo).** Development happens there. This GitHub page is the public pointer.
 [![validate](https://github.com/zambodotdev/zambo-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/zambodotdev/zambo-mcp/actions/workflows/validate.yml)
 **Add Zambo to your AI:**
