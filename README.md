@@ -18,6 +18,8 @@ Give your AI hands, memory, and proof. Your AI forgets everything the second you
 
 **Swarms:** continuity is per caller, so a swarm passes work only through handovers, with a verified receipt for each hop and a record the next agent can re-check.
 
+**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Run the tools free, every tool free once a day: https://zambo.dev/add/ 3. Wrap a finished job into a handover, one free a day: https://zambo.dev/handover/ 4. Need more today? Day Pass, $0.99 unlimited for 24 hours: https://zambo.dev/day-pass/
+
 [Add Zambo](https://zambo.dev/add/) · [Verify a receipt](https://zambo.dev/verify/) · [Day Pass](https://zambo.dev/day-pass/) · [Founder](https://zambo.dev/founder/)
 
 **Free tier:** Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Day Pass: $0.99 for unlimited use for 24 hours.
