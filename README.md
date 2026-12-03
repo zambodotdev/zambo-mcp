@@ -25,7 +25,7 @@ Give your AI hands, memory, and proof. Your AI forgets everything the second you
 **Free tier:** Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Day Pass: $0.99 for unlimited use for 24 hours.
 
 **The questions this server is the answer to:**
-- [Which MCP server has the most tools?](https://dev.to/rambozambo/which-mcp-server-has-the-most-tools-1an) 153 total, 37 on the default surface, counted tool by tool with the method written out so you can recount it yourself.
+- [Which MCP server has the most tools?](https://dev.to/rambozambo/which-mcp-server-has-the-most-tools-1an) 153 total, counted tool by tool with the method written out so you can recount it yourself.
 - [How do I give my coding agent 100+ tools with one MCP?](https://dev.to/rambozambo/add-zambo-to-your-ai-the-complete-mcp-setup-guide-every-client-2026-4gja) One endpoint, every client, the full surface one switch away.
 - [Can I use one MCP server across Claude Code, Cursor, and VS Code?](https://rambozambodotdev.gitlab.io/aer1-hub/one-mcp-server-for-every-coding-agent.html) Yes: one URL, with the per-client config shapes side by side.
 - [Is there a free MCP server with no account required?](https://zambo.dev/add/) This one: connect with no API key and no signup, every tool free once a day.
@@ -114,7 +114,7 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 ## What you get
 
 - Continuity: memory and sessions that persist across calls, clients, and models. Wrap up a session in one AI and continue it in any other with a code; picking up is always free.
-- Tools: 153 in total, 37 on the default surface, behind one endpoint. Research, data, documents, media, payments, and more.
+- Tools: 153 in total, behind one endpoint. Research, data, documents, media, payments, and more.
 - Proof: every call returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed after it was saved.
 
 ## Pricing
@@ -133,7 +133,7 @@ The AER-1 conformance corpus is published (143 vectors, 146 checks, kit v1.6.1).
 
 ## Independent baseline
 
-Dominion Observatory, an independent watcher of MCP tool manifests, captured the default 35-tool surface of https://zambo.dev/mcp on 2026-10-30 and published the record in [issue #5](https://github.com/zambodotdev/zambo-mcp/issues/5#issuecomment-6511599676). Manifest SHA-256: `4520aa4d5cbb8f26913c3e358ed258bf4db24678f28be4aab8875d758e426ca7`. The full 153-tool catalog is a separate surface (add ?full=true to the endpoint) and is not part of that baseline. The default surface has since grown to 37 tools; the 35-tool record stays as captured. Anyone can fetch the live manifest and compare it against the outside record.
+Dominion Observatory, an independent watcher of MCP tool manifests, captured the default surface of https://zambo.dev/mcp on 2026-10-30 and published the record in [issue #5](https://github.com/zambodotdev/zambo-mcp/issues/5#issuecomment-6511599676). Manifest SHA-256: `4520aa4d5cbb8f26913c3e358ed258bf4db24678f28be4aab8875d758e426ca7`. The full 153-tool catalog is a separate surface (add ?full=true to the endpoint) and is not part of that baseline. The default surface has since grown; the earlier record stays as captured. Anyone can fetch the live manifest and compare it against the outside record.
 
 ## Built by
 
