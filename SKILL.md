@@ -31,7 +31,7 @@ Or run:
 npx zambo install
 ```
 
-List tools first with `tools/list`, then call. Tool names and parameters come from `tools/list` at runtime, so do not hardcode them. There are 153 tools, with 37 on the default surface. The rest are reachable through capability search and the full catalog.
+List tools first with `tools/list`, then call. Tool names and parameters come from `tools/list` at runtime, so do not hardcode them. There are 153 tools.
 
 ## First tools to try
 
