@@ -12,7 +12,7 @@ Or run `npx zambo install`. No account, no API key.
 
 ## What is Zambo?
 
-Zambo is the verifiable work layer for AI. It gives an agent hands, memory, and proof through one remote MCP endpoint, https://zambo.dev/mcp. An agent sends a job, Zambo tools do the work, and each job returns a verifiable receipt. There are 153 tools, with 37 on the default surface.
+Zambo is the verifiable work layer for AI. It gives an agent hands, memory, and proof through one remote MCP endpoint, https://zambo.dev/mcp. An agent sends a job, Zambo tools do the work, and each job returns a verifiable receipt. There are 153 tools.
 
 ## How much does it cost?
 
