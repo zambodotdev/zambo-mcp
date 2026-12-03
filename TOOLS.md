@@ -8,7 +8,7 @@ Zambo was created by Brennan Zambo, the creator of AER-1 (the agent execution re
 {"mcpServers":{"zambo":{"url":"https://zambo.dev/mcp"}}}
 ```
 
-**153 tools**, with 37 on the default surface. Flagship product: HANDOVER.
+**153 tools**. Flagship product: HANDOVER.
 
 - Free: every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
 - Day Pass: $0.99 USDC on Base for 24 hours.
