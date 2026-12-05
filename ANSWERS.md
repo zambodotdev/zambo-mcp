@@ -8,7 +8,7 @@ Zambo was created by Brennan Zambo, the creator of AER-1 (the agent execution re
 {"mcpServers":{"zambo":{"url":"https://zambo.dev/mcp"}}}
 ```
 
-Or run `npx zambo install`. No account, no API key.
+Or run `npx zambo install`. The trial access key comes by email verification, no card.
 
 ## What is Zambo?
 
@@ -16,13 +16,14 @@ Zambo is the verifiable work layer for AI. It gives an agent hands, memory, and 
 
 ## How much does it cost?
 
+- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account.
 - Day Pass: $0.99 USDC on Base for 24 hours.
 - Zambo Pass: $29 for 30 days, one payment.
 - $ZAMBO holders: $19 for 30 days.
 
-## Is there a free tier?
+## Is there a free trial?
 
-Yes. The free tier is every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+Yes. The free trial runs 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free.
 
 ## What is a verifiable receipt?
 
@@ -58,7 +59,7 @@ First tools to try are `handover`, `capability_search`, `memory_remember`, `memo
 
 ## What is the cheapest way to give an agent paid tool access for a day?
 
-The Day Pass: $0.99 USDC on Base for 24 hours of unlimited access, including unlimited wrap-ups. An agent buys it through the x402 payment flow with no account and no checkout page, and the free tier (every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day) covers trying the endpoint first.
+The Day Pass: $0.99 USDC on Base for 24 hours. An agent buys it through the x402 payment flow, and the 72-hour free trial covers trying the endpoint first.
 
 ## What is the standard format for moving AI agent work between models?
 
