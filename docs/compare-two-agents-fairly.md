@@ -30,9 +30,8 @@ layer before either one starts:
 ```
 
 Add that entry to each agent's MCP client configuration (per-client steps
-at https://zambo.dev/add). There is no signup and no key needed to start,
-the first call lands in seconds.
-The free tier is every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+at https://zambo.dev/add). The free trial starts with an email verification and a private access key, no card and no account, and
+the first call lands in seconds. Picking up in another AI is always free.
 Every call through the endpoint returns its result
 plus a verifiable receipt at a public link. One such record, so you know
 the shape you will be scoring: https://zambo.dev/run/ef28b4c2-4355-479e-bd43-22a05122a574
