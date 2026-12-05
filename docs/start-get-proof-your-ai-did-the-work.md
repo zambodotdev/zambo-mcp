@@ -24,6 +24,6 @@ It means the work record was not changed after the fact. What you are looking at
 ## Add it free
 
 One URL, no key: https://zambo.dev/add/?ref=tutorials
-Every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+Access starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool.
 
 Check any receipt, yours or anyone's: https://zambo.dev/verify/
