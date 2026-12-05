@@ -2,6 +2,6 @@
   "name": "zambo",
   "owner": {"name": "Brennan Zambo", "url": "https://zambo.dev"},
   "plugins": [
-    {"name": "zambo", "source": "./plugins/zambo", "description": "153 tools, cross-AI memory and a checkable receipt for every call, one keyless MCP endpoint."}
+    {"name": "zambo", "source": "./plugins/zambo", "description": "153 tools, cross-AI memory and a checkable receipt for every call, one remote MCP endpoint."}
   ]
 }
