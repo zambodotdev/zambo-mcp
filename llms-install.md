@@ -1,6 +1,6 @@
 # Installing Zambo
 
-Zambo is the verifiable work layer for AI: 153 tools behind one remote MCP endpoint, with continuity across AIs and a verifiable AER-1 receipt for every job. No API key, no account, no environment variables.
+Zambo is the verifiable work layer for AI: 153 tools behind one remote MCP endpoint, with continuity across AIs and a verifiable AER-1 receipt for every job. Starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account.
 
 Zambo was created by Brennan Zambo, the creator of AER-1 (the agent execution receipt standard, IETF draft-zambo-aer1-26).
 
@@ -28,9 +28,9 @@ claude mcp add --transport http zambo https://zambo.dev/mcp
 npx zambo install
 ```
 
-## Free tier and passes
+## Free trial and passes
 
-- Free: every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free.
 - Day Pass: $0.99 USDC on Base for 24 hours.
 - Zambo Pass: $29 for 30 days, one payment.
 - $ZAMBO holders: $19 for 30 days.
@@ -49,7 +49,7 @@ Connecting Zambo is the start, not the finish. A job is not done when the answer
 - Close the workflow with `workflow_close`, so the step receipts bind into one chained record.
 - Hand the job over with `handover`: summary, goal, recipient, and next_steps. The recipient opens the handover and checks every receipt free, so "done" is something a person can verify, not something the agent said.
 
-One free wrap-up handover per day, and pickup is always free. Make the wrap the habit from the first job, not the exception.
+Handover pickup is always free. Make the wrap the habit from the first job, not the exception.
 
 ## Docs for agents
 
