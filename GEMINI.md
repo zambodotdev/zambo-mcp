@@ -6,8 +6,8 @@ Zambo is a remote MCP server: 153 tools, memory and continuity across AIs, and a
 
 ## Connection
 
-- MCP endpoint: https://zambo.dev/mcp (Streamable HTTP, no API key, no signup)
-- Free tier: every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+- MCP endpoint: https://zambo.dev/mcp (Streamable HTTP; trial access key after email verification)
+- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free.
 - Add it: https://zambo.dev/add/
 
 ## Usage tips
