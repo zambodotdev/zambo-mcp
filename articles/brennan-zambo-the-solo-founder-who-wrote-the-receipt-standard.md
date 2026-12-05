@@ -36,4 +36,4 @@ Brennan also coined the term he expects the rest of the industry to end up using
 
 The founder, in his own words and record: https://zambo.dev/founder/
 
-Add Zambo to your agent: https://zambo.dev/add/ (every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day; picking up in another AI is always free).
+Add Zambo to your agent: https://zambo.dev/add/ (the 72-hour free trial starts after the first successful work tool, with a private access key after email verification; picking up in another AI is always free).
