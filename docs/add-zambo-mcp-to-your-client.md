@@ -32,12 +32,10 @@ The endpoint is the same for every client.
 
 ## What you get
 
-- **No signup, no key.** The server answers anonymous calls. The first call
+- **Email-verified trial key.** Verify an email, receive a private access key, no card and no account. The first call
   lands in seconds.
-- **Free tier:** every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free. No card is taken to start.
-- **153 tools behind the one URL.** The default surface lists 37 everyday
-  tools so a client's tool picker stays readable; the full set is served by
-  the same endpoint.
+- **Free trial:** 72 hours from the first successful work tool, with a private access key after email verification. Picking up in another AI is always free. No card is taken to start.
+- **153 tools behind the one URL.** The full set is served by the same endpoint, and capability search keeps a client's tool picker readable.
 - **A receipt with every call.** Each result comes back with a verifiable
   receipt at a public link, including calls that were rejected. What that
   record is and how to check it:
