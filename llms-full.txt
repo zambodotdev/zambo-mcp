@@ -158,7 +158,7 @@ Main code home: https://gitlab.com/rambozambodotdev/zambo  |  AER-1 standard: ht
 - coord_complete: Complete a claimed coordination task only after the supplied Zambo receipt UUID verifies. Required arguments: task_id, receipt_uuid.
 - coord_board_read: Read a public coordination board with task statuses, claimers, and completed receipt links. Required arguments: board_id.
 - continuity_get_recent: Reads only the private receipt timeline for the supplied job or thread ID. Returns receipt links, has_more, and a cursor for the next page. Use since to filter by an inclusive RFC3339 timestamp. Optional AI client lab...
-- activity_today: Read the private, receipt-backed work ledger for this job and return its Today link. Always free and does not use the daily call allowance.
+- activity_today: Read the private, receipt-backed work ledger for this job and return its Today link. Always free.
 - zambo_home: Your private Zambo starting point: six ready-to-say goals, today's receipts and actual usage. Ask what Zambo can do for your business, site, code or money. Free.
 - continuity_list_threads: Lists named threads owned by the supplied job ID. Thread IDs can be used as _session_id by another AI client.
 - continuity_open_thread: Opens a named thread or thread ID and returns only events with stored Zambo receipts, including links to open and check each receipt.
