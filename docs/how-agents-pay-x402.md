@@ -64,11 +64,9 @@ them. If a payment is sent outside the flow, as a bare transfer to the
 address, the money can settle with nothing activated, because nothing told
 the server a purchase was being made. Pay through the 402.
 
-## Before any of this: the free tier
+## Before any of this: the free trial
 
-None of the above is needed to start. The endpoint answers anonymous
-calls with no signup and no key, with the free tier at
-every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free. Add it to a client and make
+None of the above is needed to start. The free trial runs 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free. Add it to a client and make
 the first call in seconds:
 
 ```json
@@ -82,7 +80,7 @@ the first call in seconds:
 ```
 
 Per-client steps are at https://zambo.dev/add. That is what the upgrade
-at the end of the free tier consists of: a 402, an exact USDC payment, and
+at the end of the free trial consists of: a 402, an exact USDC payment, and
 a retry with the payment attached.
 
 ## Related
