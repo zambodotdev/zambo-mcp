@@ -1,6 +1,6 @@
 # Zambo tool working set
 
-These are the tools on the default 11-tool surface plus the most-used
+These are the tools on the default surface plus the most-used
 routed tools. The complete catalog (153 tools) is searchable at runtime
 via `capability_search`, or browsable at
 `https://zambo.dev/.well-known/llms.txt`.
