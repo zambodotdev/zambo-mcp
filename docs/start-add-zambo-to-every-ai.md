@@ -25,6 +25,6 @@ Open that page and follow the steps for your app. It takes about a minute per ap
 
 ## Cost
 
-Every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free. A Day Pass is $0.99 for 24 hours when you want the full run of it.
+Access starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool. A Day Pass is $0.99 for 24 hours when you want the full run of it.
 
 Check any receipt: https://zambo.dev/verify/
