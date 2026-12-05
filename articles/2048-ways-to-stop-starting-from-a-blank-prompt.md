@@ -41,7 +41,7 @@ That is what a verifiable receipt means here, and it is worth stating plainly: a
 
 One endpoint: https://zambo.dev/mcp . Add it to your AI and the guides, the workflows, and all 153 tools are behind it, every call returning a verifiable AER-1 receipt.
 
-Pricing, in one paragraph: the free tier is every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day, and picking up in another AI is always free. The Day Pass is $0.99 for 24 hours. The Zambo Pass is $29 for 30 days, $19 for 30 days for $ZAMBO holders. Lifetime is $250, one payment. There is no annual tier.
+Pricing, in one paragraph: access starts with a 72-hour free trial, with a private access key after email verification, no card and no account, and the timer starts after the first successful work tool. Picking up in another AI is always free. The Day Pass is $0.99 for 24 hours. The Zambo Pass is $29 for 30 days, $19 for 30 days for $ZAMBO holders. Lifetime is $250, one payment. There is no annual tier.
 
 Start from a job, not a blank prompt: [zambo.dev/workflows/tasks/](https://zambo.dev/workflows/tasks/)
 
