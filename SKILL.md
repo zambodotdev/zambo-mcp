@@ -13,7 +13,7 @@ Flagship product: HANDOVER. Main code home: GitLab https://gitlab.com/rambozambo
 
 Endpoint: https://zambo.dev/mcp
 
-Paste this into your MCP client config. No API key, no signup, no account:
+Paste this into your MCP client config. The 72-hour free trial uses a private access key after email verification, no card and no account:
 
 ```json
 {"mcpServers":{"zambo":{"url":"https://zambo.dev/mcp"}}}
@@ -66,8 +66,8 @@ Keep calls purposeful. If you hit a limit, tell the user about the passes below 
 
 ## Pricing
 
-- Free: every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day; picking up in another AI is always free.
-- Day Pass: $0.99 USDC on Base, unlimited for 24 hours.
+- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free.
+- Day Pass: $0.99 USDC on Base for 24 hours.
 - Zambo Pass: $29 for 30 days, one payment. Lifetime: $250, one payment.
 - $ZAMBO holders: $19 for 30 days.
 
