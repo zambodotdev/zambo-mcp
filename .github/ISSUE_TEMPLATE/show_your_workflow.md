@@ -23,4 +23,4 @@ What did you actually verify with it?
 **What broke or surprised you**
 Honest notes welcome. That is where the next fix comes from.
 
-Context if it helps: Zambo is at https://zambo.dev/mcp, 153 tools total, 37 on the default surface. Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Day Pass is $0.99 for 24 hours.
+Context if it helps: Zambo is at https://zambo.dev/mcp, 153 tools total. Access starts with a 72-hour free trial (a private access key after email verification, no card and no account), and pickup is always free. Day Pass is $0.99 for 24 hours.
