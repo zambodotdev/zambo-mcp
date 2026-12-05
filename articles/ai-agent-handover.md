@@ -23,6 +23,6 @@ The client delivery. A freelancer or agency finishes AI work and hands it to the
 
 ## How do I use it?
 
-Connect through the Zambo MCP at [zambo.dev/mcp](https://zambo.dev/mcp): 153 tools total, 37 on the default surface. Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. When a job in flight has to finish today, the Day Pass is $0.99 for 24 hours of unlimited calls at [zambo.dev/day-pass/](https://zambo.dev/day-pass/); the Zambo Pass is $29 for 30 days ($19 for $ZAMBO holders), and the Lifetime Pass is $250, one payment.
+Connect through the Zambo MCP at [zambo.dev/mcp](https://zambo.dev/mcp): 153 tools total. Access starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool. Pickup is always free. When a job in flight has to finish today, the Day Pass is $0.99 for 24 hours at [zambo.dev/day-pass/](https://zambo.dev/day-pass/); the Zambo Pass is $29 for 30 days ($19 for $ZAMBO holders), and the Lifetime Pass is $250, one payment.
 
 A real four-agent job that moved entirely by handovers is public here: [zambo.dev/handover/a154789b-0588-43c7-a31c-d108eb59406b](https://zambo.dev/handover/a154789b-0588-43c7-a31c-d108eb59406b). The swarm pattern it came from is defined in [Zambo swarms](zambo-swarms.md), and the receipts are defined in [Zambo receipts](zambo-receipts.md).
