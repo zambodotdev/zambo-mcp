@@ -22,6 +22,6 @@ That is the whole trick. Your work follows you from AI to AI instead of living t
 ## Add it free
 
 Add Zambo to each AI you use, one URL, no key: https://zambo.dev/add/?ref=tutorials
-Every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+Access starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool.
 
 Check any receipt: https://zambo.dev/verify/
