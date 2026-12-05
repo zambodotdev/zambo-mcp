@@ -5,7 +5,7 @@ Why Zambo is safe to connect to. Every claim here is verifiable.
 ## Verifiable facts
 
 - **MIT licensed.** The full server source is public at <https://github.com/zambodotdev/zambo-mcp>.
-- **Zero-auth free tier.** Every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day, no account, no API key. There is no credential to leak because none is issued.
+- **Email-verified trial key.** The 72-hour free trial starts after the first successful work tool: verify an email, receive a private access key, no card and no account. The key is a credential; treat it like one.
 - **Official MCP registry.** Listed as `io.github.zambodotdev/zambo` (status: active) at <https://registry.modelcontextprotocol.io>.
 - **Public reliability scoreboard.** Verified tool runs are published at <https://zambo.dev/reliability>. If a tool degrades, it shows up there.
 - **Receipts.** Every execution returns a receipt proving the job ran. "Type a job, get a receipt" is the contract.
@@ -15,7 +15,7 @@ Why Zambo is safe to connect to. Every claim here is verifiable.
 ## What Zambo cannot do
 
 - It cannot read your files, your shell, or your environment unless you paste them into a tool call yourself.
-- It cannot bill you without the explicit Day Pass or Zambo Pass purchase flow. The free tier never asks for payment details.
+- It cannot bill you without the explicit Day Pass or Zambo Pass purchase flow. The free trial never asks for payment details.
 
 ## Report an issue
 
