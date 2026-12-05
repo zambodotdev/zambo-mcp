@@ -2,9 +2,8 @@ install in claude code: /plugin marketplace add zambodotdev/zambo-mcp then /plug
 # Zambo: Claude Code Plugin
 
 Give your AI hands, memory, and proof. Zambo is the verifiable work layer for
-AI. This plugin connects Claude Code to the Zambo MCP server: 153 tools (37
-on the default surface) for code audit, lead generation, strategy, wallet
-scoring, credit discovery, and prompt defense, behind one zero-auth endpoint.
+AI. This plugin connects Claude Code to the Zambo MCP server: 153 tools for code audit, lead generation, strategy, wallet
+scoring, credit discovery, and prompt defense, behind one remote endpoint.
 
 ## Install
 
@@ -15,14 +14,14 @@ scoring, credit discovery, and prompt defense, behind one zero-auth endpoint.
 
 ## What you get
 
-- **Zero auth**: every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day; picking up in another AI is always free. No account, no API key.
-- **153 tools** via `https://zambo.dev/mcp` (Streamable HTTP), 37 on the default surface
+- **Free trial**: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account; picking up in another AI is always free.
+- **153 tools** via `https://zambo.dev/mcp` (Streamable HTTP)
 - **Receipts**: every job returns a verifiable receipt (`mode=verify`)
 - **Cross-session continuity**: sessions continue across clients
 
 ## Pricing
 
-A Day Pass is $0.99, unlimited for 24 hours. Zambo Pass: $29 for 30 days,
+A Day Pass is $0.99 for 24 hours. Zambo Pass: $29 for 30 days,
 one payment. Lifetime: $250, one payment. $ZAMBO holders: $19 for 30 days.
 
 ## Links
@@ -32,6 +31,6 @@ one payment. Lifetime: $250, one payment. $ZAMBO holders: $19 for 30 days.
 - Agent docs: https://zambo.dev/.well-known/llms.txt
 
 ---
-next step: add zambo to your ai in one url, no key, no account: https://zambo.dev/add/?ref=claude-plugin
+next step: add zambo to your ai in one url and start the free trial: https://zambo.dev/add/?ref=claude-plugin
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
