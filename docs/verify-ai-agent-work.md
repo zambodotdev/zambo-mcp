@@ -53,11 +53,10 @@ existing for your own calls:
 ```
 
 Save that in your client's MCP configuration, or follow the per-client steps
-at https://zambo.dev/add. There is no signup and no key needed to start. The
+at https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the timer starts after the first successful work tool. The
 first call lands in seconds, and every call returns its result plus a
-verifiable receipt at a public link.
-The free tier is every tool free once a day, plus 3 continue calls shared across tools, and one free wrap-up handover per day. Picking up in another AI is always free.
-The endpoint serves 153 tools in total behind the one URL, 37 of them on the default surface.
+verifiable receipt at a public link. Picking up in another AI is always free.
+The endpoint serves 153 tools in total behind the one URL.
 
 ## A worked example you can check yourself
 
@@ -100,7 +99,7 @@ stops at your own disk.
 
 If the verification runs all day rather than once, the paid rungs are a
 Day Pass at $0.99 USDC on Base for 24 hours or the Zambo Pass at $29 for
-30 days, one payment. The method above is identical on the free tier.
+30 days, one payment. The method above is identical on the free trial.
 
 - The record format, including why even rejected calls are recorded, is
   AER-1: https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
