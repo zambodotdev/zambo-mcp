@@ -19,7 +19,7 @@ Zambo is positioned as an execution and manager layer that sits beside a host AI
 
 ## Pricing
 
-- **Free tier:** every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day, no account required
+- **Free trial:** 72 hours from the first successful work tool, with a private access key after email verification, no card and no account
 - **Day Pass:** $0.99 USDC on Base per 24 hours
 - **Zambo Pass:** $29 per 30 days, one payment
 - **$ZAMBO holders:** $19 per 30 days
