@@ -10,7 +10,7 @@ Zambo was created by Brennan Zambo, the creator of AER-1 (the agent execution re
 
 **153 tools**. Flagship product: HANDOVER.
 
-- Free: every tool free once a day, plus 3 continue calls, and one free wrap-up handover per day. Picking up in another AI is always free.
+- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free.
 - Day Pass: $0.99 USDC on Base for 24 hours.
 - Zambo Pass: $29 for 30 days, one payment.
 - $ZAMBO holders: $19 for 30 days.
@@ -45,7 +45,7 @@ Source: tools.json in this repo. Descriptions are one-line summaries from tools.
 - `agent_network` - Coordinate a permissioned Zambo Room across humans and registered AI agents.
 - `zambot_legendary_spark` - Generate a LEGENDARY SPARK, the highest tier of ZAMBOT intelligence.
 - `zambot_fix` - Diagnose and fix broken AI-generated code, identifying the exact failure mode.
-- `zambro_analyze` - Free, unlimited opportunity scanner with 21 specialized branches.
+- `zambro_analyze` - Opportunity scanner with 21 specialized branches.
 - `provibe_audit` - AI code audit for a public GitHub repository, with a Provibe score from 0 to 100.
 - `credithunt` - Live verified index of AI and cloud startup credit programs.
 - `leadsignal` - AI lead generation for contractors and local service businesses.
