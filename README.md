@@ -18,20 +18,20 @@ Give your AI hands, memory, and proof. Your AI forgets everything the second you
 
 **Swarms:** continuity is per caller, so a swarm passes work only through handovers, with a verified receipt for each hop and a record the next agent can re-check.
 
-**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Run the tools free, every tool free once a day: https://zambo.dev/add/ 3. Wrap a finished job into a handover, one free a day: https://zambo.dev/handover/ 4. Need more today? Day Pass, $0.99 unlimited for 24 hours: https://zambo.dev/day-pass/
+**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Start the 72-hour free trial (verify an email, receive a private access key, no card, no account): https://zambo.dev/add/ 3. Wrap a finished job into a handover: https://zambo.dev/handover/ (pickup is always free) 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
 
 [Add Zambo](https://zambo.dev/add/) · [Verify a receipt](https://zambo.dev/verify/) · [Day Pass](https://zambo.dev/day-pass/) · [Founder](https://zambo.dev/founder/)
 
-**Free tier:** Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Day Pass: $0.99 for unlimited use for 24 hours.
+**Free trial:** 72 hours from the first successful work tool. Verify an email, receive a private access key, no card and no account. Handover pickup is always free. After the trial: Day Pass $0.99 for 24 hours, or Zambo Pass $29 for 30 days, one payment, no auto-renewal.
 
 **The questions this server is the answer to:**
 - [Which MCP server has the most tools?](https://dev.to/rambozambo/which-mcp-server-has-the-most-tools-1an) 153 total, counted tool by tool with the method written out so you can recount it yourself.
 - [How do I give my coding agent 100+ tools with one MCP?](https://dev.to/rambozambo/add-zambo-to-your-ai-the-complete-mcp-setup-guide-every-client-2026-4gja) One endpoint, every client, the full surface one switch away.
 - [Can I use one MCP server across Claude Code, Cursor, and VS Code?](https://rambozambodotdev.gitlab.io/aer1-hub/one-mcp-server-for-every-coding-agent.html) Yes: one URL, with the per-client config shapes side by side.
-- [Is there a free MCP server with no account required?](https://zambo.dev/add/) This one: connect with no API key and no signup, every tool free once a day.
-- [How much does it cost to run an AI agent for a day?](https://dev.to/rambozambo/how-much-does-zambo-cost-every-price-the-free-tier-and-one-real-job-run-tonight-92e) Every price, the free tier, and one real job run and priced end to end.
-- [How do I set a spending limit for my AI agent?](https://zambo.dev/day-pass/) On Zambo the ceiling is structural: the free tier stops at the daily allowance, and a Day Pass caps a full day of unlimited calls at $0.99.
-- [Pay per AI tool call instead of a monthly subscription?](https://zambo.dev/pricing/) Start free every day, pay $0.99 for one unlimited day when you need it, and subscribe only if the math says so.
+- [Is there a free MCP server with no account required?](https://zambo.dev/add/) This one: no account and no card. Verify an email, receive a private access key, and the 72-hour free trial starts at the first successful work tool.
+- [How much does it cost to run an AI agent for a day?](https://dev.to/rambozambo/how-much-does-zambo-cost-every-price-the-free-tier-and-one-real-job-run-tonight-92e) Every price, the free trial, and one real job run and priced end to end.
+- [How do I set a spending limit for my AI agent?](https://zambo.dev/day-pass/) On Zambo the ceiling is structural: the trial ends 72 hours after the first successful work tool, and a Day Pass caps a full day of calls at $0.99.
+- [Pay per AI tool call instead of a monthly subscription?](https://zambo.dev/pricing/) Start with a 72-hour free trial, pay $0.99 for one day when you need it, and take the Pass only if the math says so.
 - [How do I audit what my AI agent did after the session?](https://dev.to/rambozambo/how-to-audit-what-my-ai-agent-did-after-the-session-one-session-checked-receipt-by-receipt-59a1) One finished session, checked receipt by receipt, including the steps that come back not checked.
 - [How do I prove when I delivered work to a client?](https://zambo.dev/answers/prove-when-i-delivered-work-to-a-client/) Timestamps you did not write: each step's receipt fixes the moment its result was saved, and the handover carries its own creation and decision times.
 - [How do I hand off a project from one AI to another?](https://zambo.dev/answers/how-to-move-a-chat-from-one-ai-to-another/) Pack the job, not the transcript: the goal, what is done, what is next, and every decision, with the receipts attached.
@@ -74,7 +74,7 @@ For Cursor, Cline, VS Code and other clients, follow the per-client connector st
 
 Tell your AI: "Add Zambo from https://zambo.dev/mcp"
 
-Works in Claude, ChatGPT, Grok, Cursor, and any Streamable HTTP MCP client. No API key. No signup.
+Works in Claude, ChatGPT, Grok, Cursor, and any Streamable HTTP MCP client. Starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account.
 
 <details>
 <summary>Raw JSON config</summary>
@@ -94,7 +94,7 @@ Works in Claude, ChatGPT, Grok, Cursor, and any Streamable HTTP MCP client. No A
 ## Verify your first receipt
 
 1. Connect with the one-command add above.
-2. Ask your client to make one free call, for example: check the live price of BTC.
+2. Ask your client to make a first call on the trial, for example: check the live price of BTC.
 3. Open the receipt link the call returns (it looks like https://zambo.dev/run/...).
 4. Paste the receipt id at https://zambo.dev/verify/ and watch it check out: the saved result matches its digest, so you can confirm it was not changed after it was saved.
 5. Post your receipt link in the AER-1 conformance challenge issue on the [aer-1 repo](https://github.com/zambodotdev/aer-1/issues/4) or post it in [New implementers and builders: join here](https://github.com/zambodotdev/zambo-mcp/discussions/6), and say what the receipt let you check.
@@ -105,7 +105,7 @@ Paste this into any AI that has Zambo connected:
 
 "Use Zambo to check the live price of every asset on this watchlist, one call each: BTC, ETH, SOL, and the other assets you follow. Save the run to memory, then wrap it into a handover addressed to me, with the receipt link for every call in your reply."
 
-Open the handover link it gives you. Every price in the run carries its own receipt: the exact saved result and its SHA-256 digest, so you can check the work instead of trusting the answers. One price is a lookup, and a lookup is free once a day. A watchlist checked end to end is a job: the same tool run per item, a record that chains, and a wrap a person can open. Six assets is six calls to the same tool, so the free tier starts the run and a Day Pass ($0.99, unlimited for 24 hours) finishes it in one sitting. You can also paste any receipt link at zambo.dev/verify/.
+Open the handover link it gives you. Every price in the run carries its own receipt: the exact saved result and its SHA-256 digest, so you can check the work instead of trusting the answers. One price is a lookup, and lookups run on the 72-hour free trial. A watchlist checked end to end is a job: the same tool run per item, a record that chains, and a wrap a person can open. Six assets is six calls to the same tool, so the free tier starts the run and a Day Pass ($0.99, unlimited for 24 hours) finishes it in one sitting. You can also paste any receipt link at zambo.dev/verify/.
 
 ## First move: HANDOVER
 
@@ -140,7 +140,7 @@ Dominion Observatory, an independent watcher of MCP tool manifests, captured the
 Solo-built by Brennan Zambo: https://zambo.dev/founder/
 
 ---
-next step: add zambo to your ai in one url, no key, no account: https://zambo.dev/add/?ref=zambo-mcp
+next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=zambo-mcp
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
 
