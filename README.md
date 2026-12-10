@@ -10,9 +10,9 @@
 
 **The verifiable work layer for AI.**
 
-Created by Brennan Zambo. Zambo is the origin product for agent execution receipts, and every call returns a verifiable [AER-1](https://rambozambodotdev.gitlab.io/aer1-hub/aer-1.html) receipt. AER-1 is the open standard for agent execution receipts (IETF Internet-Draft draft-zambo-aer1-26). Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Conformance corpus: https://zambo.dev/aer1/corpus.json (143 vectors, 146 checks, digest sha256:4ea44dc07125a6f9b7fa472450a30fb56265771cfe87b1772a02b03d1fc166f2)
+Created by Brennan Zambo. Zambo is the origin product for agent execution receipts, and every call returns a verifiable [AER-1](https://rambozambodotdev.gitlab.io/aer1-hub/aer-1.html) receipt. AER-1 is the open standard for agent execution receipts (IETF Internet-Draft draft-zambo-aer1-26). Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Conformance corpus: https://zambo.dev/aer1/corpus.json (144 vectors, 147 checks, digest sha256:90adb2fa49d6c5552c3884b18b34f66d1a00ec31414e551c5b7357276903b05d)
 
-Give your AI hands, memory, and proof. Your AI forgets everything the second you close the chat. Zambo fixes that: wrap up a session in one AI and continue it in any other with a code, and picking up is always free. One remote MCP endpoint with 153 tools, continuity that carries work across AIs, and a verifiable receipt for every job, so "done" is something you can check.
+Give your AI tools, swarms, receipts, and a clean handover. Your AI forgets everything the second you close the chat. Zambo fixes that: wrap up a session in one AI and continue it in any other with a code, and picking up is always free. One remote MCP endpoint with 154 tools, continuity that carries work across AIs, and a verifiable receipt for every job, so "done" is something you can check.
 
 **HANDOVER is the flagship:** hand a live job from one AI to another as one link, with the full record attached.
 
@@ -114,7 +114,7 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 ## What you get
 
 - Continuity: memory and sessions that persist across calls, clients, and models. Wrap up a session in one AI and continue it in any other with a code; picking up is always free.
-- Tools: 153 in total, behind one endpoint. Research, data, documents, media, payments, and more.
+- Tools: 154 in total (40 in the default set), behind one endpoint. Research, data, documents, media, payments, and more.
 - Proof: every call returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed after it was saved.
 
 ## Pricing Free trial: 72 hours from the first successful work tool. Verify an email, receive a private access key, no card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
@@ -125,7 +125,7 @@ Agents pay with USDC on Base through x402. Humans pay by card or PayPal.
 
 Zambo receipts follow AER-1, the open standard for agent execution receipts, now at draft 26:
 https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
-The AER-1 conformance corpus is published (143 vectors, 146 checks, kit v1.6.1). Laurent Lemonnier's independent implementation passes the full corpus (143 of 143); other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
+The AER-1 conformance corpus is published (144 vectors, 147 checks, kit v1.6.2). Laurent Lemonnier's independent implementation passes the full corpus (143 of 143); other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
 36 independent implementers have built or run AER-1 implementations from the draft text alone. The checked rows: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
 
 ## Independent baseline
