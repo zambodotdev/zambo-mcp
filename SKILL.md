@@ -1,6 +1,6 @@
 ---
 name: zambo
-description: Gives your agent hands through Zambo, the verifiable work layer for AI, with 153 tools behind one remote MCP endpoint. Use when a task needs real work, memory, or continuity beyond the model's own knowledge.
+description: Gives your agent hands through Zambo, the verifiable work layer for AI, with 154 tools behind one remote MCP endpoint. Use when a task needs real work, memory, or continuity beyond the model's own knowledge.
 ---
 
 # Zambo
@@ -31,7 +31,7 @@ Or run:
 npx zambo install
 ```
 
-List tools first with `tools/list`, then call. Tool names and parameters come from `tools/list` at runtime, so do not hardcode them. There are 153 tools.
+List tools first with `tools/list`, then call. Tool names and parameters come from `tools/list` at runtime, so do not hardcode them. There are 154 tools (40 in the default set).
 
 ## First tools to try
 
