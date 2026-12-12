@@ -18,17 +18,17 @@ Give your AI tools, swarms, receipts, and a clean handover. Your AI forgets ever
 
 **Swarms:** continuity is per caller, so a swarm passes work only through handovers, with a verified receipt for each hop and a record the next agent can re-check.
 
-**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Start the 72-hour free trial (verify an email, receive a private access key, no card, no account): https://zambo.dev/pricing/#free-trial 3. Wrap a finished job into a handover: https://zambo.dev/handover/ (pickup is always free) 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
+**Start here, in order:** 1. Check a receipt free: https://zambo.dev/verify/ 2. Start the 72-hour free trial (call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call; no card, no account): https://zambo.dev/pricing/#free-trial 3. Wrap a finished job into a handover: https://zambo.dev/handover/ (pickup is always free) 4. After the trial: Day Pass, $0.99 for 24 hours: https://zambo.dev/day-pass/
 
 [Add Zambo](https://zambo.dev/add/) · [Verify a receipt](https://zambo.dev/verify/) · [Day Pass](https://zambo.dev/day-pass/) · [Founder](https://zambo.dev/founder/)
 
-**Free trial:** 72 hours from the first successful work tool. Verify an email, receive a private access key, no card and no account. Handover pickup is always free. After the trial: Day Pass $0.99 for 24 hours, or Zambo Pass $29 for 30 days, one payment, no auto-renewal.
+**Free trial:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Handover pickup is always free. After the trial: Day Pass $0.99 for 24 hours, or Zambo Pass $29 for 30 days, one payment, no auto-renewal.
 
 **The questions this server is the answer to:**
-- [Which MCP server has the most tools?](https://dev.to/rambozambo/which-mcp-server-has-the-most-tools-1an) 153 total, counted tool by tool with the method written out so you can recount it yourself.
+- [Which MCP server has the most tools?](https://dev.to/rambozambo/which-mcp-server-has-the-most-tools-1an) counted tool by tool with the method written out so you can recount it yourself.
 - [How do I give my coding agent 100+ tools with one MCP?](https://dev.to/rambozambo/add-zambo-to-your-ai-the-complete-mcp-setup-guide-every-client-2026-4gja) One endpoint, every client, the full surface one switch away.
 - [Can I use one MCP server across Claude Code, Cursor, and VS Code?](https://rambozambodotdev.gitlab.io/aer1-hub/one-mcp-server-for-every-coding-agent.html) Yes: one URL, with the per-client config shapes side by side.
-- [Is there a free MCP server with no account required?](https://zambo.dev/add/) This one: no account and no card. Verify an email, receive a private access key, and the 72-hour free trial starts at the first successful work tool.
+- [Is there a free MCP server with no account required?](https://zambo.dev/add/) This one: no account and no card. call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call.
 - [How much does it cost to run an AI agent for a day?](https://dev.to/rambozambo/how-much-does-zambo-cost-every-price-the-free-tier-and-one-real-job-run-tonight-92e) Every price, the free trial, and one real job run and priced end to end.
 - [How do I set a spending limit for my AI agent?](https://zambo.dev/day-pass/) On Zambo the ceiling is structural: the trial ends 72 hours after the first successful work tool, and a Day Pass caps a full day of calls at $0.99.
 - [Pay per AI tool call instead of a monthly subscription?](https://zambo.dev/pricing/) Start with a 72-hour free trial, pay $0.99 for one day when you need it, and take the Pass only if the math says so.
@@ -74,7 +74,7 @@ For Cursor, Cline, VS Code and other clients, follow the per-client connector st
 
 Tell your AI: "Add Zambo from https://zambo.dev/mcp"
 
-Works in Claude, ChatGPT, Grok, Cursor, and any Streamable HTTP MCP client. Starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account.
+Works in Claude, ChatGPT, Grok, Cursor, and any Streamable HTTP MCP client. Starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account.
 
 <details>
 <summary>Raw JSON config</summary>
@@ -117,7 +117,7 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 - Tools: 154 in total (40 in the default set), behind one endpoint. Research, data, documents, media, payments, and more.
 - Proof: every call returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed after it was saved.
 
-## Pricing Free trial: 72 hours from the first successful work tool. Verify an email, receive a private access key, no card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
+## Pricing Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
 Zambo Pass: $29 for 30 days. $ZAMBO holders: $19 for 30 days. Lifetime Pass: $250, one payment.
 Agents pay with USDC on Base through x402. Humans pay by card or PayPal.
 
