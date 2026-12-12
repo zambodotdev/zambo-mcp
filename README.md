@@ -118,14 +118,14 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 - Proof: every call returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed after it was saved.
 
 ## Pricing Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
-Zambo Pass: $29 for 30 days. $ZAMBO holders: $19 for 30 days. Lifetime Pass: $250, one payment.
+Zambo Pass: $29 for 30 days. Lifetime Pass: $250, one payment.
 Agents pay with USDC on Base through x402. Humans pay by card or PayPal.
 
 ## Proof
 
 Zambo receipts follow AER-1, the open standard for agent execution receipts, now at draft 26:
 https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
-The AER-1 conformance corpus is published (144 vectors, 147 checks, kit v1.6.2). Laurent Lemonnier's independent implementation passes the full corpus (143 of 143); other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
+The AER-1 conformance corpus is published (144 vectors, 147 checks, kit v1.6.2). Laurent Lemonnier's independent implementation passes the full corpus; other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
 36 independent implementers have built or run AER-1 implementations from the draft text alone. The checked rows: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
 
 ## Independent baseline
@@ -134,7 +134,7 @@ Dominion Observatory, an independent watcher of MCP tool manifests, captured the
 
 ## Built by
 
-Solo-built by Brennan Zambo: https://zambo.dev/founder/
+Built by Brennan Zambo: https://zambo.dev/founder/
 
 ---
 next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=zambo-mcp
