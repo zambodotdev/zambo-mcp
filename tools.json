@@ -1,7 +1,7 @@
 {
  "server": "Zambo Stack",
  "endpoint": "https://zambo.dev/mcp",
- "tool_count": 153,
+ "tool_count": 154,
  "tools": [
   {
    "name": "handover",
@@ -217,11 +217,11 @@
   },
   {
    "name": "stack_architect",
-   "description": "Design the OPTIMAL Zambo Stack configuration for any goal - sequences 153 tools intelligently, estimates time and cost, returns paste-ready MCP configs. Smarter than capability_search: it doesn't list tools, it builds a complete execution workflow. Returns: ordered tool sequence with inputs/outputs, full MCP config ready to paste, cost breakdown, time estimate, the non-obvious power move, and anti-patterns to avoid. Perfect for planning any multi-tool pipeline. Runs on the 72-hour free trial or a Zambo Pass. Required arguments: goal."
+   "description": "Design the OPTIMAL Zambo Stack configuration for any goal - sequences 154 tools intelligently, estimates time and cost, returns paste-ready MCP configs. Smarter than capability_search: it doesn't list tools, it builds a complete execution workflow. Returns: ordered tool sequence with inputs/outputs, full MCP config ready to paste, cost breakdown, time estimate, the non-obvious power move, and anti-patterns to avoid. Perfect for planning any multi-tool pipeline. Runs on the 72-hour free trial or a Zambo Pass. Required arguments: goal."
   },
   {
    "name": "zambo_compose",
-   "description": "Run Zambo Autopilot - the 6-tool intelligence chain: ZAMBOT Spark \u2192 Zambo Score \u2192 Drift Detection \u2192 shared work state Breakthroughs \u2192 verifiable Chain Proof \u2192 Email Digest. The most powerful single call in the Zambo Stack. Triggers 153 tools in sequence and returns a provably-linked intelligence digest. For Pass holders: set a goal once, get daily automated intelligence delivered to your inbox. For all users: run the full chain now and get results immediately. Runs on the 72-hour free trial or a Zambo Pass; the Pass adds daily automated runs + email delivery. Required arguments: goal."
+   "description": "Run Zambo Autopilot - the 6-tool intelligence chain: ZAMBOT Spark \u2192 Zambo Score \u2192 Drift Detection \u2192 shared work state Breakthroughs \u2192 verifiable Chain Proof \u2192 Email Digest. The most powerful single call in the Zambo Stack. Triggers 154 tools in sequence and returns a provably-linked intelligence digest. For Pass holders: set a goal once, get daily automated intelligence delivered to your inbox. For all users: run the full chain now and get results immediately. Runs on the 72-hour free trial or a Zambo Pass; the Pass adds daily automated runs + email delivery. Required arguments: goal."
   },
   {
    "name": "market_pulse",
