@@ -52,7 +52,7 @@ your calls run through the endpoint:
 ```
 
 Add that to your MCP client's configuration, or use the per-client steps at
-https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the first call lands in seconds. Picking up in another AI is always free. From
+https://zambo.dev/add. To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account, and the first call lands in seconds. Picking up in another AI is always free. From
 there the flow is three calls: `handover` creates the package from the
 session's work, `handover_status` reads its current state, and
 `handover_list` shows the handovers on the account. Each handover also has
