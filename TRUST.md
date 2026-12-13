@@ -5,7 +5,7 @@ Why Zambo is safe to connect to. Every claim here is verifiable.
 ## Verifiable facts
 
 - **MIT licensed.** The full server source is public at <https://github.com/zambodotdev/zambo-mcp>.
-- **Email-verified trial key.** The 72-hour free trial starts after the first successful work tool: verify an email, receive a private access key, no card and no account. The key is a credential; treat it like one.
+- **Email-verified trial.** To start the 72-hour free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. Your trial key is a credential; treat it like one.
 - **Official MCP registry.** Listed as `io.github.zambodotdev/zambo` (status: active) at <https://registry.modelcontextprotocol.io>.
 - **Public reliability scoreboard.** Verified tool runs are published at <https://zambo.dev/reliability>. If a tool degrades, it shows up there.
 - **Receipts.** Every execution returns a receipt proving the job ran. "Type a job, get a receipt" is the contract.
