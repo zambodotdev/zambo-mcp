@@ -14,7 +14,7 @@ scoring, credit discovery, and prompt defense, behind one remote endpoint.
 
 ## What you get
 
-- **Free trial**: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account; picking up in another AI is always free.
+- **Free trial**: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call; no card and no account; picking up in another AI is always free.
 - **154 tools** via `https://zambo.dev/mcp` (Streamable HTTP)
 - **Receipts**: every job returns a verifiable receipt (`mode=verify`)
 - **Cross-session continuity**: sessions continue across clients
