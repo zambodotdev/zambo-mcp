@@ -12,18 +12,18 @@ Or run `npx zambo install`. The trial access key comes by email verification, no
 
 ## What is Zambo?
 
-Zambo is the verifiable work layer for AI. It gives an agent hands, memory, and proof through one remote MCP endpoint, https://zambo.dev/mcp. An agent sends a job, Zambo tools do the work, and each job returns a verifiable receipt. There are 153 tools.
+Zambo is the verifiable work layer for AI. It gives an agent hands, memory, and proof through one remote MCP endpoint, https://zambo.dev/mcp. An agent sends a job, Zambo tools do the work, and each job returns a verifiable receipt. There are 154 tools.
 
 ## How much does it cost?
 
-- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account.
+- Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account.
 - Day Pass: $0.99 USDC on Base for 24 hours.
 - Zambo Pass: $29 for 30 days, one payment.
 - $ZAMBO holders: $19 for 30 days.
 
 ## Is there a free trial?
 
-Yes. The free trial runs 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free.
+Yes. To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Picking up in another AI is always free.
 
 ## What is a verifiable receipt?
 
