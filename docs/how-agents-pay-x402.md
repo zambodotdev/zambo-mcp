@@ -66,7 +66,7 @@ the server a purchase was being made. Pay through the 402.
 
 ## Before any of this: the free trial
 
-None of the above is needed to start. The free trial runs 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free. Add it to a client and make
+None of the above is needed to start. To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Picking up in another AI is always free. Add it to a client and make
 the first call in seconds:
 
 ```json
