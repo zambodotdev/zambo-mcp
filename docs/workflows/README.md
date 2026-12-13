@@ -14,7 +14,7 @@ Seven runnable workflows for people who run AI agents, each one proven by a live
 
 ## Start
 
-Zambo starts with a 72-hour free trial: verify an email, receive a private access key, no card, no account. The clock starts at your first successful work tool, not at signup.
+Zambo starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, no card, no account. Your 72 hours start on your first real work call, not at signup.
 
 Claim your key: https://zambo.dev/mcp
 
