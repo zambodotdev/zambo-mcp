@@ -16,7 +16,7 @@ That is the workflow working: the attack became a receipt instead of an incident
 
 ## Run it yourself
 
-Claim your key: https://zambo.dev/pricing/#free-trial
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call
 
 Your first job: screen the next prompt your agent is about to act on. Paste the text you were about to hand it, especially anything that came from a page, a file, or a stranger.
 
@@ -36,6 +36,6 @@ Prompt injection succeeds when hostile text reaches an agent with the same stand
 
 ## Access
 
-Zambo starts with a 72-hour free trial: verify an email, receive a private access key, no card, no account. The clock starts at your first successful work tool, not at signup. After the trial, a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, one payment each, no auto-renewal. Receipt checking at zambo.dev/verify stays free, and handover pickup is always free.
+Zambo starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. After the trial, a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, one payment each, no auto-renewal. Receipt checking at zambo.dev/verify stays free, and handover pickup is always free.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
