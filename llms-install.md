@@ -1,6 +1,6 @@
 # Installing Zambo
 
-Zambo is the verifiable work layer for AI: 153 tools behind one remote MCP endpoint, with continuity across AIs and a verifiable AER-1 receipt for every job. Starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account.
+Zambo is the verifiable work layer for AI: 154 tools behind one remote MCP endpoint, with continuity across AIs and a verifiable AER-1 receipt for every job. Starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account.
 
 Zambo was created by Brennan Zambo, the creator of AER-1 (the agent execution receipt standard, IETF draft-zambo-aer1-26).
 
@@ -30,7 +30,7 @@ npx zambo install
 
 ## Free trial and passes
 
-- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free.
+- Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. Handover pickup is always free.
 - Day Pass: $0.99 USDC on Base for 24 hours.
 - Zambo Pass: $29 for 30 days, one payment.
 - $ZAMBO holders: $19 for 30 days.
