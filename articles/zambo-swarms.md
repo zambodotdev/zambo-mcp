@@ -21,6 +21,6 @@ The whole chain. The final handover resolves to a public page where every step's
 
 ## How do I run one?
 
-The teach-line package is [zambo-swarm on PyPI](https://pypi.org/project/zambo-swarm/), and the agents connect through the Zambo MCP at [zambo.dev/mcp](https://zambo.dev/mcp): 153 tools total. Access starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool. Pickup is always free. A Day Pass is $0.99 for 24 hours when a swarm job has to finish today, at [zambo.dev/day-pass/](https://zambo.dev/day-pass/).
+The teach-line package is [zambo-swarm on PyPI](https://pypi.org/project/zambo-swarm/), and the agents connect through the Zambo MCP at [zambo.dev/mcp](https://zambo.dev/mcp): 154 tools total. Access starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. Pickup is always free. A Day Pass is $0.99 for 24 hours when a swarm job has to finish today, at [zambo.dev/day-pass/](https://zambo.dev/day-pass/).
 
 The receipts underneath all of this are [Zambo receipts](zambo-receipts.md), and the standard they follow is [AER-1](what-is-aer-1.md). The founder's page is [zambo.dev/founder/](https://zambo.dev/founder/).
