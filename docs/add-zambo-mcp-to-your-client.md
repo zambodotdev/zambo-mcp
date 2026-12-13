@@ -32,10 +32,9 @@ The endpoint is the same for every client.
 
 ## What you get
 
-- **Email-verified trial key.** Verify an email, receive a private access key, no card and no account. The first call
-  lands in seconds.
-- **Free trial:** 72 hours from the first successful work tool, with a private access key after email verification. Picking up in another AI is always free. No card is taken to start.
-- **153 tools behind the one URL.** The full set is served by the same endpoint, and capability search keeps a client's tool picker readable.
+- **Free trial.** Call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. The first call lands in seconds.
+- **Free trial:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. Picking up in another AI is always free. No card is taken to start.
+- **154 tools behind the one URL.** The full set is served by the same endpoint, and capability search keeps a client's tool picker readable.
 - **A receipt with every call.** Each result comes back with a verifiable
   receipt at a public link, including calls that were rejected. What that
   record is and how to check it:
@@ -75,7 +74,7 @@ https://zambo.dev/run/ef28b4c2-4355-479e-bd43-22a05122a574
   cannot use a bare URL entry; check whether your client supports remote
   servers over HTTP before debugging the URL itself.
 - **Calls answer but the tool list looks short.** That is the default
-  surface doing its job. The 37 listed tools are the everyday set; the full set is 153 tools served by the same endpoint.
+  surface doing its job. The 37 listed tools are the everyday set; the full set is 154 tools served by the same endpoint.
 
 ## Next steps
 
