@@ -2,12 +2,12 @@
 
 **The verifiable work layer for AI.**
 
-Zambo is a remote MCP server: 153 tools, memory and continuity across AIs, and a verifiable AER-1 receipt for every job.
+Zambo is a remote MCP server: 154 tools, memory and continuity across AIs, and a verifiable AER-1 receipt for every job.
 
 ## Connection
 
 - MCP endpoint: https://zambo.dev/mcp (Streamable HTTP; trial access key after email verification)
-- Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Picking up in another AI is always free.
+- Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. Picking up in another AI is always free.
 - Add it: https://zambo.dev/add/
 
 ## Usage tips
