@@ -2,7 +2,7 @@ install in claude code: /plugin marketplace add zambodotdev/zambo-mcp then /plug
 # Zambo: Claude Code Plugin
 
 Give your AI hands, memory, and proof. Zambo is the verifiable work layer for
-AI. This plugin connects Claude Code to the Zambo MCP server: 153 tools for code audit, lead generation, strategy, wallet
+AI. This plugin connects Claude Code to the Zambo MCP server: 154 tools for code audit, lead generation, strategy, wallet
 scoring, credit discovery, and prompt defense, behind one remote endpoint.
 
 ## Install
@@ -15,7 +15,7 @@ scoring, credit discovery, and prompt defense, behind one remote endpoint.
 ## What you get
 
 - **Free trial**: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account; picking up in another AI is always free.
-- **153 tools** via `https://zambo.dev/mcp` (Streamable HTTP)
+- **154 tools** via `https://zambo.dev/mcp` (Streamable HTTP)
 - **Receipts**: every job returns a verifiable receipt (`mode=verify`)
 - **Cross-session continuity**: sessions continue across clients
 
