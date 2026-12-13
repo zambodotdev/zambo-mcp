@@ -17,7 +17,7 @@ The acceptance call's receipt: https://zambo.dev/run/0e1573a2-c49d-4d87-af93-d5a
 
 ## Run it yourself
 
-Claim your key: https://zambo.dev/pricing/#free-trial
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call
 
 Your first job: accept one handover and read its receipts before you approve the work. The next delivery you receive, check the record first and let the summary wait.
 
@@ -37,6 +37,6 @@ Most bad deliveries pass because acceptance is a vibe. This workflow turns accep
 
 ## Access
 
-Zambo starts with a 72-hour free trial: verify an email, receive a private access key, no card, no account. The clock starts at your first successful work tool, not at signup. After the trial, a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, one payment each, no auto-renewal. Saved jobs, handovers, and receipts stay available after the trial; handover pickup is always free, and receipt checking at zambo.dev/verify stays free.
+Zambo starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. After the trial, a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, one payment each, no auto-renewal. Saved jobs, handovers, and receipts stay available after the trial; handover pickup is always free, and receipt checking at zambo.dev/verify stays free.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
