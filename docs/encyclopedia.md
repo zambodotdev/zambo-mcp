@@ -11,7 +11,7 @@ Zambo is positioned as an execution and manager layer that sits beside a host AI
 - **Protocol:** Model Context Protocol (MCP), Streamable HTTP transport; negotiates protocol versions `2026-07-28` and `2024-11-05`
 - **Endpoint:** `https://zambo.dev/mcp`
 - **Authentication:** none required for the base tier (zero-auth)
-- **Tool catalog:** 153 native MCP tools across 17 live products, covering strategy, code audit (ProvibeCode), lead generation, wallet scoring, credit discovery, and prompt defense
+- **Tool catalog:** 154 native MCP tools across 17 live products, covering strategy, code audit (ProvibeCode), lead generation, wallet scoring, credit discovery, and prompt defense
 - **Discovery model:** a core set of tools is listed directly; the full catalog is reachable through a universal dispatcher tool and capability search
 - **License:** MIT
 - **Repository:** github.com/zambodotdev/zambo-mcp
@@ -19,7 +19,7 @@ Zambo is positioned as an execution and manager layer that sits beside a host AI
 
 ## Pricing
 
-- **Free trial:** 72 hours from the first successful work tool, with a private access key after email verification, no card and no account
+- **Free trial:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account
 - **Day Pass:** $0.99 USDC on Base per 24 hours
 - **Zambo Pass:** $29 per 30 days, one payment
 - **$ZAMBO holders:** $19 per 30 days
