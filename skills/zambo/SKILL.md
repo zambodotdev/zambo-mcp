@@ -2,7 +2,7 @@
 name: zambo
 description: >-
   Gives the agent hands through Zambo, the verifiable work layer for AI,
-  with 153 tools behind one remote MCP endpoint. Use this whenever the user
+  with 154 tools behind one remote MCP endpoint. Use this whenever the user
   asks the agent to do real work beyond chatting: hand work to another AI
   or a client, search for a tool, save or recall a fact, pick up recent
   work, audit a website, or search the full Zambo tool catalog. Triggers on
@@ -31,7 +31,7 @@ Terminal install: `npx zambo install`. Also: `claude mcp add --transport http za
 
 ## Use
 
-There are 153 tools. The full catalog is reachable through capability search:
+There are 154 tools. The full catalog is reachable through capability search:
 
 1. **Find the tool** - call `capability_search` with the job described in plain words. It returns the matching tool and its arguments.
 2. **Execute** - call the matching tool with its name and arguments.
@@ -56,7 +56,7 @@ Key tools (see `references/tools.md` for the working set):
 
 ## Rules
 
-- Access runs on the 72-hour free trial (a private access key after email verification, no card, no account) or a pass. Never ask the user to paste their access key in chat.
+- Access runs on the 72-hour free trial (call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account) or a pass. Never ask the user to paste their access key in chat.
 - Always return the receipt. "Type a job, get a receipt" is the contract.
 - Pricing: free trial, 72 hours from the first successful work tool, picking up in another AI is always free; Day Pass $0.99 USDC on Base for 24 hours; Zambo Pass $29 for 30 days, one payment; Lifetime $250, one payment; $ZAMBO holders $19 for 30 days.
 - If a call fails, surface Zambo's error to the user verbatim, since its errors are written to be actionable.
