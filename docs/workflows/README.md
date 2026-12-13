@@ -16,7 +16,7 @@ Seven runnable workflows for people who run AI agents, each one proven by a live
 
 Zambo starts with a 72-hour free trial: verify an email, receive a private access key, no card, no account. The clock starts at your first successful work tool, not at signup.
 
-Claim your key: https://zambo.dev/pricing/#free-trial
+Claim your key: https://zambo.dev/mcp
 
 After the trial: $0.99 finishes the day, $29 covers the month. One payment, no auto-renewal. Saved jobs, handovers, and receipts stay available; handover pickup is always free, and receipt checking at zambo.dev/verify stays free.
 
