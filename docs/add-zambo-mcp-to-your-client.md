@@ -74,7 +74,7 @@ https://zambo.dev/run/ef28b4c2-4355-479e-bd43-22a05122a574
   cannot use a bare URL entry; check whether your client supports remote
   servers over HTTP before debugging the URL itself.
 - **Calls answer but the tool list looks short.** That is the default
-  surface doing its job. The 37 listed tools are the everyday set; the full set is 154 tools served by the same endpoint.
+  surface doing its job. The 40 listed tools are the everyday set; the full set is 154 tools served by the same endpoint.
 
 ## Next steps
 
