@@ -12,7 +12,7 @@ https://zambo.dev/run/d578c2b5-f725-41a4-8686-45a6f39b6116
 
 ## Run it yourself
 
-Claim your key: https://zambo.dev/pricing/#free-trial
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call
 
 Your first job: audit the repo your agent just claimed it finished. Paste the repo URL, read the score and the findings, then decide if "done" was true.
 
@@ -32,6 +32,6 @@ The audit is deterministic static analysis over the actual repository tree, and 
 
 ## Access
 
-Zambo starts with a 72-hour free trial: verify an email, receive a private access key, no card, no account. The clock starts at your first successful work tool, not at signup. After the trial, a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, one payment each, no auto-renewal. Receipt checking at zambo.dev/verify stays free, and handover pickup is always free.
+Zambo starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. After the trial, a Day Pass is $0.99 for 24 hours and the Zambo Pass is $29 for 30 days, one payment each, no auto-renewal. Receipt checking at zambo.dev/verify stays free, and handover pickup is always free.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
