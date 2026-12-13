@@ -24,6 +24,6 @@ It means the work record was not changed after the fact. What you are looking at
 ## Add it free
 
 One URL, no key: https://zambo.dev/add/?ref=tutorials
-Access starts with a 72-hour free trial: verify an email, receive a private access key, no card and no account, and the timer starts after the first successful work tool.
+Access starts with a 72-hour free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account.
 
 Check any receipt, yours or anyone's: https://zambo.dev/verify/
