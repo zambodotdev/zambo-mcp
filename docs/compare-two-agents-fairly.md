@@ -30,13 +30,12 @@ layer before either one starts:
 ```
 
 Add that entry to each agent's MCP client configuration (per-client steps
-at https://zambo.dev/add). The free trial starts with an email verification and a private access key, no card and no account, and
-the first call lands in seconds. Picking up in another AI is always free.
+at https://zambo.dev/add). To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account, and the first call lands in seconds. Picking up in another AI is always free.
 Every call through the endpoint returns its result
 plus a verifiable receipt at a public link. One such record, so you know
 the shape you will be scoring: https://zambo.dev/run/ef28b4c2-4355-479e-bd43-22a05122a574
 
-Zambo is the verifiable work layer for AI: 153 tools behind the one
+Zambo is the verifiable work layer for AI: 154 tools behind the one
 endpoint, each call receipted under AER-1. Two agents on the same endpoint
 leave the same shape of trail. That shared shape is the entire
 precondition for a fair score.
