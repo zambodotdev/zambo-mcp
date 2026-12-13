@@ -53,10 +53,10 @@ existing for your own calls:
 ```
 
 Save that in your client's MCP configuration, or follow the per-client steps
-at https://zambo.dev/add. The free trial starts with an email verification and a private access key, no card and no account, and the timer starts after the first successful work tool. The
+at https://zambo.dev/add. To start the free trial, call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account. The
 first call lands in seconds, and every call returns its result plus a
 verifiable receipt at a public link. Picking up in another AI is always free.
-The endpoint serves 153 tools in total behind the one URL.
+The endpoint serves 154 tools in total behind the one URL.
 
 ## A worked example you can check yourself
 
