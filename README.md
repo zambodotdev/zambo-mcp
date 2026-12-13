@@ -126,7 +126,7 @@ Agents pay with USDC on Base through x402. Humans pay by card or PayPal.
 Zambo receipts follow AER-1, the open standard for agent execution receipts, now at draft 26:
 https://datatracker.ietf.org/doc/draft-zambo-aer1/26/
 The AER-1 conformance corpus is published (144 vectors, 147 checks, kit v1.6.2). Laurent Lemonnier's independent implementation passes the full corpus; other independent runs are scoped subsets, recorded on the conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
-36 independent implementers have built or run AER-1 implementations from the draft text alone. The checked rows: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
+50+ independent implementers have built or run AER-1 implementations from the draft text alone. The checked rows: https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md
 
 ## Independent baseline
 
