@@ -138,7 +138,7 @@ The AER-1 conformance corpus is published (144 vectors, 147 checks, kit v1.6.2).
 
 ## Independent baseline
 
-Dominion Observatory, an independent watcher of MCP tool manifests, captured the default surface of https://zambo.dev/mcp on 2026-10-30 and published the record in [issue #5](https://github.com/zambodotdev/zambo-mcp/issues/5#issuecomment-6511599676). Manifest SHA-256: `4520aa4d5cbb8f26913c3e358ed258bf4db24678f28be4aab8875d758e426ca7`. The full 153-tool catalog is a separate surface (add ?full=true to the endpoint) and is not part of that baseline. The default surface has since grown; the earlier record stays as captured. Anyone can fetch the live manifest and compare it against the outside record.
+Dominion Observatory, an independent watcher of MCP tool manifests, captured the default surface of https://zambo.dev/mcp on 2026-10-30 and published the record in [issue #5](https://github.com/zambodotdev/zambo-mcp/issues/5#issuecomment-6511599676). Manifest SHA-256: `4520aa4d5cbb8f26913c3e358ed258bf4db24678f28be4aab8875d758e426ca7`. The full catalog is a separate surface (add ?full=true to the endpoint) and is not part of that baseline; at capture it held 153 tools, and the live catalog now holds 154 tools total, 40 in the default set. The default surface has since grown; the earlier record stays as captured. Anyone can fetch the live manifest and compare it against the outside record.
 
 ## Built by
 
