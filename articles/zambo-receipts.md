@@ -12,7 +12,7 @@ That design answers the everyday problem: an agent finishes a job and hands back
 
 A receipt proves the saved result was not changed after the fact. If one byte of the recorded output differed, the recomputed hash would not match, and verification would fail. A receipt does not prove the answer was right, and Zambo never claims it does. It proves the record is intact, which is the part that has to be checkable before any argument about quality can start.
 
-Verification is one public computation: fetch the receipt, recompute the hash over the saved bytes, compare. No account, no permission, no trust in Zambo required. The conformance corpus any implementation can test against, 143 vectors and 146 checks, is served live at [zambo.dev/aer1/corpus.json](https://zambo.dev/aer1/corpus.json), and the standard itself is the IETF Internet-Draft [draft-zambo-aer1-26](https://datatracker.ietf.org/doc/draft-zambo-aer1/26/).
+Verification is one public computation: fetch the receipt, recompute the hash over the saved bytes, compare. No account, no permission, no trust in Zambo required. The conformance corpus any implementation can test against, 144 vectors and 147 checks (kit 1.6.2), is served live at [zambo.dev/aer1/corpus.json](https://zambo.dev/aer1/corpus.json), and the standard itself is the IETF Internet-Draft [draft-zambo-aer1-26](https://datatracker.ietf.org/doc/draft-zambo-aer1/26/).
 
 ## Where do Zambo receipts show up in real work?
 
