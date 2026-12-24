@@ -120,7 +120,7 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 ## What you get
 
 - Continuity: memory and sessions that persist across calls, clients, and models. Wrap up a session in one AI and continue it in any other with a code; picking up is always free.
-- Tools: 154 in total (40 in the default set), behind one endpoint. Research, data, documents, media, payments, and more.
+- Tools: 154 in total (12 in the slim default set), behind one endpoint. Research, data, documents, media, payments, and more.
 - Proof: every call returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed after it was saved.
 
 ## Pricing Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
