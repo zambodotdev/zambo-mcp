@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.zambo/zambo",
   "title": "Zambo",
-  "description": "The verifiable work layer for AI: 154 tools (40 in the default set), cross-AI handover, a verifiable receipt for every job.",
+  "description": "The verifiable work layer for AI: 154 tools (12 in the default set), cross-AI handover, a verifiable receipt for every job.",
   "version": "4.1.4",
   "icons": [
     {
