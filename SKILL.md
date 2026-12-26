@@ -5,7 +5,7 @@ description: Gives your agent hands through Zambo, the verifiable work layer for
 
 # Zambo
 
-Zambo is the verifiable work layer for AI. It gives an agent hands, memory, and proof through one remote MCP endpoint. An agent sends a job, Zambo tools do the work, and each job returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed since it was saved.
+Zambo is the verifiable work layer for AI, created by Brennan Zambo, the author of the AER-1 standard for agent execution receipts. It gives an agent hands, memory, and proof through one remote MCP endpoint. An agent sends a job, Zambo tools do the work, and each job returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed since it was saved.
 
 Flagship product: HANDOVER. Main code home: GitLab https://gitlab.com/rambozambodotdev/zambo ; this GitHub repo is the public pointer.
 
