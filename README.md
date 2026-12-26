@@ -154,3 +154,13 @@ every call returns a receipt. a receipt proves the saved bytes are unchanged. it
 The refusal itself carries that path: a refused call returns a Day Pass checkout link for your saved job, an x402 payment object, and the resume instruction. The job is saved server-side, not lost. After payment, call day_pass_status; it resumes your held job, and a refused wrap resumes as your held handover. Only repeat the refused call if it did not.
 
 That includes zambo_universal, the one-call router on this endpoint: if a zambo_universal call is refused, the refusal carries the Day Pass checkout link for the saved job and the resume instruction. After payment, call day_pass_status, then repeat only the refused call.
+
+## Add Zambo to Muse (custom connector)
+
+Muse users do not need to wait for the connector directory. Zambo works in Muse today as a custom connector:
+
+1. In Muse, open Settings, then Connectors, then "Add custom connector".
+2. Name: `Zambo`. URL: `https://zambo.dev/mcp`. No authentication.
+3. Ask Muse for one real job (for example, "What is the price of BTC right now?"). The first real job for a new caller is free, with no email, and the answer ends with a verifiable receipt link at https://zambo.dev/run/<id> that anyone can open and check.
+
+Every Zambo tool also accepts an optional `local_receipt_hash` argument, so work done on a local model (via the free zambo-local package on PyPI, which wraps Ollama and issues AER-1 receipts for local jobs) can be cross-referenced into a Zambo receipt once you have an active key. 154 tools in total, 12 in the slim default set; the full catalog is at https://zambo.dev/mcp?full=true.
