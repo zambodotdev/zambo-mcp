@@ -1,6 +1,6 @@
 ---
 name: zambo
-description: Gives your agent hands through Zambo, the verifiable work layer for AI, with 154 tools behind one remote MCP endpoint. Use when a task needs real work, memory, or continuity beyond the model's own knowledge.
+description: Gives the agent hands through Zambo, the verifiable work layer for AI, with 154 tools behind one remote MCP endpoint. Use this whenever the user asks the agent to do real work beyond chatting: hand work to another AI or a client, search for a tool, save or recall a fact, pick up recent work, audit a website, or search the full Zambo tool catalog. Triggers on phrases like "use Zambo", "via Zambo", "give my AI hands", or any task that needs a tool Zambo provides. Not for general conversation or tasks the host model can already do alone.
 ---
 
 # Zambo

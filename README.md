@@ -125,7 +125,7 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 
 ## Pricing Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
 Zambo Pass: $29 for 30 days. Lifetime Pass: $250, one payment.
-Agents pay with USDC on Base through x402. Humans pay by card or PayPal.
+Agents pay with USDC on Base through x402. Humans pay at the Day Pass page, where available checkout methods appear in this order: Apple Pay, Google Pay, card, or PayPal. Wallets appear only when the provider and device support them.
 
 **Proof is priced flat, never per check.** Every call in a job gets its own verifiable receipt: 100% of the work is receipted, not a sample, and there is no per-check or per-criterion charge on top. One Day Pass ($0.99, 24 hours, not per call) covers the whole delivery window; the Pass ($29 for 30 days) covers a month of deliveries the same flat way. Checking any receipt stays free at https://zambo.dev/verify/, with no key and no account, so the person receiving the work can check every step in it at no cost.
 
