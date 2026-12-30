@@ -120,7 +120,7 @@ HANDOVER is the front door: hand work from one AI to another, or to a client, as
 ## What you get
 
 - Continuity: memory and sessions that persist across calls, clients, and models. Wrap up a session in one AI and continue it in any other with a code; picking up is always free.
-- Tools: 154 in total (12 in the slim default set), behind one endpoint. Research, data, documents, media, payments, and more.
+- Tools: 154 in total (14 in the slim default set), behind one endpoint. Research, data, documents, media, payments, and more.
 - Proof: every call returns a verifiable AER-1 receipt. A receipt proves the saved result was not changed after it was saved.
 
 ## Pricing Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card and no account. Handover pickup is always free. Day Pass: $0.99 for 24 hours.
@@ -138,7 +138,7 @@ The AER-1 conformance corpus is published (144 vectors, 147 checks, kit v1.6.2).
 
 ## Independent baseline
 
-Dominion Observatory, an independent watcher of MCP tool manifests, captured the default surface of https://zambo.dev/mcp on 2026-10-30 and published the record in [issue #5](https://github.com/zambodotdev/zambo-mcp/issues/5#issuecomment-6511599676). Manifest SHA-256: `4520aa4d5cbb8f26913c3e358ed258bf4db24678f28be4aab8875d758e426ca7`. The full catalog is a separate surface (add ?full=true to the endpoint) and is not part of that baseline; at capture it held 153 tools, and the live catalog now holds 154 tools total, 12 in the slim default set, which carries every money tool. The earlier record stays as captured. Anyone can fetch the live manifest and compare it against the outside record.
+Dominion Observatory, an independent watcher of MCP tool manifests, captured the default surface of https://zambo.dev/mcp on 2026-10-30 and published the record in [issue #5](https://github.com/zambodotdev/zambo-mcp/issues/5#issuecomment-6511599676). Manifest SHA-256: `4520aa4d5cbb8f26913c3e358ed258bf4db24678f28be4aab8875d758e426ca7`. The full catalog is a separate surface (add ?full=true to the endpoint) and is not part of that baseline; at capture it held 153 tools, and the live catalog now holds 154 tools total, 14 in the slim default set, which carries every money tool. The earlier record stays as captured. Anyone can fetch the live manifest and compare it against the outside record.
 
 ## Built by
 
@@ -163,4 +163,4 @@ Muse users do not need to wait for the connector directory. Zambo works in Muse 
 2. Name: `Zambo`. URL: `https://zambo.dev/mcp`. No authentication.
 3. Ask Muse for one real job (for example, "What is the price of BTC right now?"). The first real job for a new caller is free, with no email, and the answer ends with a verifiable receipt link at https://zambo.dev/run/<id> that anyone can open and check.
 
-Every Zambo tool also accepts an optional `local_receipt_hash` argument, so work done on a local model (via the free zambo-local package on PyPI, which wraps Ollama and issues AER-1 receipts for local jobs) can be cross-referenced into a Zambo receipt once you have an active key. 154 tools in total, 12 in the slim default set; the full catalog is at https://zambo.dev/mcp?full=true.
+Every Zambo tool also accepts an optional `local_receipt_hash` argument, so work done on a local model (via the free zambo-local package on PyPI, which wraps Ollama and issues AER-1 receipts for local jobs) can be cross-referenced into a Zambo receipt once you have an active key. 154 tools in total, 14 in the slim default set; the full catalog is at https://zambo.dev/mcp?full=true.
